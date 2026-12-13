@@ -1,0 +1,10 @@
+Komponen pihak ketiga yang ikut dibundel saat build:
+
+1. gMod v1.10.4.0 (gMod.dll) - https://github.com/gwdevhub/gMod
+   Kelanjutan uMod/TexMod. Lisensi GPL-3.0. Dipakai sebagai d3d9.dll di folder game.
+   Kalau kamu membagikan hasil build, sertakan lisensi GPL-3.0 dan tautan source di atas.
+
+2. d3dx9_43.dll - DirectX End-User Runtime (Microsoft). Hanya disalin ke folder game
+   kalau Windows belum punya, dan dihapus lagi lewat "Pulihkan folder game".
+
+3. Format .tpf dibaca mengikuti kode uMod (GPL), yang mengkreditkan Tonttu (TPFcreate).
